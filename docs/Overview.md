@@ -91,7 +91,7 @@ Use this section to link your study to related datasets in MetaboLights or other
 
 A MetaboLights study brings together the experimental design, sample descriptions, analytical assays, protocols, metabolite annotations, and associated files. Use the pages in the next sections to learn about each part of a study and the information to provide.
 
-- [Samples](Sample.md): describe the biological materials and sample characteristics.
+- [Samples](Samples.md): describe the biological materials and sample characteristics.
 - [Assays](Assay.md): record the analytical assays and their relationship to samples.
 - [Protocols](Protocol.md): document the procedures used to prepare and analyse samples.
 - [Metabolites](MAF.md): provide metabolite identification and annotation information.
