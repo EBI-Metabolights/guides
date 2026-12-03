@@ -38,13 +38,13 @@ nav:
   - MetaboLights Home: https://www.ebi.ac.uk/metabolights
   - General:
     - Checklist And General:
-      - MetaboLights Account: MetaboLights_account.md
       - Home: index.md
+      - MetaboLights Account: MetaboLights_account.md
   - Submission Guide:
-    - Submission overview: Study_description.md
+    - Submission overview: Submission_Guide.md
   - Study Sections:
     - Overview: Overview.md
-    - Samples: Sample.md
+    - Samples: Samples.md
     - Assays: Assay.md
     - Protocols: Protocol.md
     - Metabolites: MAF.md
@@ -52,7 +52,9 @@ nav:
       - Files Overview: Files.md
       - Upload using Globus: Globus.md
   - Example Studies: Examples.md
-  - Troubleshooting: FAQs.md
+  - Troubleshooting:
+    - Troubleshooting guide: Troubleshooting.md
+    - FAQs: FAQs.md
 # - Video Tutorial: Video.md
 plugins:
 - mkdocs-video
