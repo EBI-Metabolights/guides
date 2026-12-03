@@ -1,5 +1,5 @@
-# Sample
-The sample information should provide all relevant facts about each sample and any controls/standards included in the study. There is ONE sample sheet per study.
+# Samples
+The samples information should provide all relevant facts about each sample and any controls/standards included in the study. There is ONE sample sheet per study.
 
 Sample metadata should include a unique sample name, organism, organism part (for controls use e.g., experimental blank and solvent) and sample type (e.g., experimental sample, pooled quality control sample, solvent blank, etc.). Further sample descriptors should be included where available by selecting **+Factor** to add new columns (e.g., Gender, Age, Treatment).
 

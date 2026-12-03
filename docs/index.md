@@ -67,6 +67,14 @@
 - [X] Define and update your study release date.
 
 ///
+## Submission Process
+
+Overview of the 3 stages in the study submission process.
+
+
+![Process](assets/images/NEW_GUIDES/NewWorkflow.png){width=500}
+
+For step-by-step instructions on how to submit a study, check the '[Submission Guide](https://ebi-metabolights.github.io/guides/Submission_Guide/#login-and-create-new-study)' tab in these guides.
 
 ## Overview
 
@@ -98,24 +106,65 @@ You can upload your raw data files now or later. We recommend starting your subm
 
 Use the Online Editor option to view and edit existing submissions. Access through *My Studies* page or with a study URL.  
 
-![Edit](assets/images/NEW_GUIDES/QuickStartOverview_Edit.png)
+![Edit](assets/images/NEW_GUIDES/QuickStartOverview_Edit_NEW.png)
 
-**Note:** *You can give collaborators edit rights to the study following these [steps](Study_description.md/#study-access-for-authors).*
+**Note:** *You can give collaborators edit rights to the study following these [steps](Submission_Guide.md/#study-access-for-authors).*
+
+All studies can be edited directly online. To access, choose from the options below.
+
+- Navigate to MetaboLights [Online Editor Homepage](https://www.ebi.ac.uk/metabolights/editor/console) and click Study overview.
+
+![Portal](assets/images/NEW_GUIDES/Edit_StudyOverview.png)
+
+- Use the temporary URL assigned when your study was created. This will be something like (https://www.ebi.ac.uk/metabolights/editor/study/REQxxx). 
+
+When editing a study, you can switch between **Guided Submission** and the **Study Overview** editor at any time. 1) Select the **Guided Submission** tab on the right side of the screen.
+
+![Portal](assets/images/NEW_GUIDES/GuidedSubmission_OnlineEditor_GuidedSubmission.png)
+
+Or 2) Choose same option from your **My Studies** page.
+
+![Portal](assets/images/NEW_GUIDES/GuidedSubmission_MyStudies_GuidedSubmission.png)
+
+To return to the Online Editor, click the **'Study Overview'** tab on the right side of the screen.
+![Portal](assets/images/NEW_GUIDES/GuidedSubmission_OnlineEditor_StudyOverview.png)
+
+You can edit studies in the **online editor**, or download and edit metadata files (for example, in MS Excel), then re-upload and synchronize them with your study. See: '[Files](Files.md)' section in these Guides. 
+
+It is important **not to remove existing columns, change column order or alter column headers** when editing, as the format is a fixed requirement linked to validation. 
+
+In the Samples Section additional columns can be added, by choosing **+factor**, to better describe samples. This should be done online before downloading files. For more information on this, please check the '[Samples](Samples.md)' section in these Guides. 
+
+In the Metabolites Annotation Files (**MAF** files), additional columns can be added **ONLY** after the 'smallmolecule_abundance_std_error_sub' column. For more information please check the '[Metabolites](MAF.md)' section in these Guides. 
+
+Some sections of metadata require ontology fields. When adding information using the online options, ontology options will appear as you type. If uploading a file without ontologies added, the Online Editor will prompt you to select ontologies in the fields above the tables.
 
 ///
 
 
 /// success | Validate 
 
-Studies must pass validation to be private. Validation errors are evident in the information bar at the top of the study (if nothing is displayed the study has passed validation). Details of errors are available in the study validations tab.
-
-![Validation Tab](assets/images/NEW_GUIDES/QuickStartOverview_Validate.png)
-
 **Validation Framework v2** - With the aim of improving reporting and speeding up data release, the MetaboLights team has developed a more structured and stricter [new study validation ruleset](https://github.com/EBI-Metabolights/mtbls-validation). 
 
+Temporary submission requests (REQxxx) must pass validation to be able to change status from 'Provisional' to ‘Private’ and get assigned a full MetaboLights study accession number (MTBLSxxx). 
 
-Temporary submission requests (REQxxx) must pass validation to be promoted to ‘Private’ and get assigned a full MetaboLights study accession number (MTBLSxxx). 
-Validation errors are evident in the information bar at the top of the study (if no validation box is displayed, next to ‘Release Date’, the study has passed validation). Details of errors are available in the ‘Study Validations’ tab.
+When validation is required, the **Validations** tab turns red.
+
+![Validation Tab](assets/images/NEW_GUIDES/QuickStartOverview_Validate_NEW.png)
+
+Click **Start Validation** to run the validation job. When it finishes, the results appear in the Validation box.
+
+![Portal](assets/images/NEW_GUIDES/QuickStartOverview_Validation_Result.png){width=400}
+
+The validations report can be downloaded by clicking on the **Download Report** button. The resulting reports generated each time the validations are triggered are available by selecting the **Select a Report** drop-down menu.
+
+![Portal](assets/images/NEW_GUIDES/QuickStartOverview_Validation_Report.png){width=400}
+
+Further information is available in the Study Validations tab. There are 7 validation tabs, which include the reported **ERRORS** and **WARNINGS** found in all sections of the study. 
+
+<span style="color: #059efe"><strong>Important</strong></span>: You must resolve all **Errors** before you can progress your study. **Warnings** do not prevent you from changing your study's status to 'Private' or 'Public', but addressing them is recommended because they can help improve your study's annotation.
+
+**Rerun study validation after making any changes**, such as updating metadata or uploading data files. A message will indicate when validation needs to be rerun. If you have any questions or need help, contact [MetaboLights Help](mailto:metabolights-help@ebi.ac.uk).
 
 
 ///
@@ -125,37 +174,21 @@ Validation errors are evident in the information bar at the top of the study (if
 
 To promote your temporary submission request (REQxxx) to ‘Private’ and obtain a full MetaboLights study accession number (MTBLSxxx), select **Status** and change from 'Provisional' to ‘Private’. 
 
-![Submit](assets/images/NEW_GUIDES/QuickStartOverview_Private.png)
+![Submit](assets/images/NEW_GUIDES/QuickStartOverview_Private_NEW.png)
 
 /// warning | Update release date before making your study Private
 If your study reaches 'Private' status, you can make it public at any time. 
 
 MetaboLights will automatically release your dataset to the public 1) when the selected release date is reached or 2) upon notification of the corresponding publication. 
 
+**Note:** MetaboLights curation will be retained in certain cases.
 If the MetaboLights team selects your study for manual curation, the curation process may extend the selected release date and the study will become public once the curation is complete. 
 
 ///
 
-/// note | Update your 'Private' study
+/// note | How to update your 'Private' study
 
 'Private’ studies cannot be edited. If amendments are required (e.g. update manuscript DOI number, update release), change your study status to 'Provisional' and update your study. After you complete amendments, validate your study and update study status to 'Private' again.
-///
-
-
-/// note  | What to include in your Manuscript
-
-Please add to your manuscript the following sentence (typically in the "Methods" section or just before/in the Acknowledgements):
-
-
-"The metabolomics data have been deposited to MetaboLights[1] repository with the study identifier MTBLSxxx".
-
-MetaboLights reference:
-
-[1] Payne, T., Amaladoss, F.X., Hunter, J.E., Karaman, I., Martin, C., Polliapram, N.R.K., Tejera, N., Williams, M., Yurekten, O. and Vizcaíno, J.A. (2026). MetaboLights in 2027: Public metabolomics data at scale. Nucleic Acids Research. [online] doi:10.1093/nar/gkag1199.
-
-We would recommend you to also include this information in a much abridged form into the abstract itself, e.g. "Data are available via MetaboLights with identifier MTBLSxxx."
-
-///
 ///
 
 
@@ -163,14 +196,20 @@ We would recommend you to also include this information in a much abridged form 
 
 ‘Private' studies offer a private read-only 'Reviewer Link' on the study page, which it will make easier to share your validated submissions with collaborators, reviewers, editors, etc.
 
-![Validation Tab](assets/images/NEW_GUIDES/QuickStartOverview_ReviewerLink.png)
+![Validation Tab](assets/images/NEW_GUIDES/QuickStartOverview_ReviewerLink_NEW.png)
 
-Private studies also provide a **Private access token**. Share this token only with the intended reviewer, editor, or collaborator, together with the reviewer link when required.
+Private studies also provide a **Private access token**. This token allows controlled read-only access to the private study before it is made public. Share this token **only** with the intended reviewer, editor, or collaborator, together with the reviewer link when required.
 
-![Private access token](assets/images/reviewer-accesstoken.png)
+![Private access token](assets/images/NEW_GUIDES/QuickStartOverview_ReviewerLink_Token.png)
 
-**Note:** MetaboLights curation will be retained in certain cases.
+1. Open your private study in the MetaboLights Online Editor.
+2. Locate the **Reviewer Link** section at the top of the study page.
+3. Copy the **Private access token** shown with the reviewer link.
+4. Share the token only with the intended reviewer, editor, or collaborator.
 
+/// warning
+Treat the private access token as confidential. Anyone with the reviewer link and token may be able to view the private study before publication.
+**Do <span style="color: blue"><strong>NOT</strong></span> include the Reviewer Link and/or Private access token in your Publication**
 ///
 
 
@@ -178,9 +217,9 @@ Private studies also provide a **Private access token**. Share this token only w
 
 Make your study public once your manuscript is accepted and no further updates are needed.
 
-![Publish](assets/images/NEW_GUIDES/MakeStudyPublic.png)
+![Publish](assets/images/NEW_GUIDES/MakeStudyPublic_NEW.png)
 
-**Note:** *It can take up to 24h for your study to be publicly available.*
+**Note:** *It can take up to **24h** for your study to be publicly available.*
 
 Please add to your manuscript the following sentence (typically in the "Methods" section or just before/in the Acknowledgements):
 
@@ -192,15 +231,8 @@ MetaboLights reference:
 
 We would recommend you to also include this information in a much abridged form into the abstract itself, e.g. *"Data are available via MetaboLights with identifier MTBLSxxx."*
 
-**Note:** Please send manuscript DOI to [MetaboLights help](mailto:metabolights-help@ebi.ac.uk) once available.
+**Note:** Please send manuscript DOI to [MetaboLights Help](mailto:metabolights-help@ebi.ac.uk) once available.
 ///
-
-## Submission Process
-
-Overview of the 3 stages in the study submission process.
-
-
-![Process](assets/images/NEW_GUIDES/NewWorkflow.png){width=500}
 
 ### 'In Curation' Studies 
 
@@ -215,53 +247,15 @@ For those submitters who wish to make their studies ***Public***, please:
    
 4) Change status to ***Private*** (i.e. keep private until publication is out) or ***Public*** (for immediate release).
 
-## Create Study
-
-Select [Submit study](https://www.ebi.ac.uk/metabolights/editor/console) followed by 'Create New Study' to be taken to the Guided Submission Portal.
-If you have an existing account you will first be taken to My Studies where you can choose to edit an existing study (MTBLSxxx) or create a new study (REQxxx).
-
-### Guided Submission Portal
-
-The Guided Submission Portal will take you through the steps to create your MetaboLights submission (study).
-A new temporary submission request will be automatically generated with a unique study identifier. 
-
-![Portal](assets/images/NEW_GUIDES/GuidedSubmission.png)
-
-You can exit the guided submission at any time and the information you have added will be automatically saved. To re-enter the study in Guided Submission mode, simply go to My Studies and select the Guided Submission option below the study information.
-
-You can also switch between guided submission and online editor at any point by clicking on the icon on the bottom right of the screen. 
-
-![Portal](assets/images/NEW_GUIDES/GuidedSubmission_OnlineEditor.png)
-
 ### Submitters and authors
 
 Submitters are the study creators and editors, they have access and edit rights to the private study during the submission process and correspondence will be directed to the submitter. They will also be the main contact for once the study is public.
 
 Study Contacts are named contributors (as for a manuscript) but will not automatically have edit rights or private access to the study.
 
-The submitter can provide access & edit rights to collaborators provided they have a MetaboLights account by adding first as an author and then choosing [Make submitter](Study_description.md#authors).
+The submitter can provide access & edit rights to collaborators provided they have a MetaboLights account by adding first as an author and then choosing [Make submitter](Submission_Guide.md#authors).
 
 A Submitter can only create or currently have a maximum of 2 studies in the Submission stage. If you need to create more studies then contact the MetaboLights team through the support email: metabolights-help@ebi.ac.uk.
-
-## Edit Study
-
- All studies can be edited directly online. To access, choose from the options below.
-
-- Navigate to MetaboLights Online Editor[Home](https://www.ebi.ac.uk/metabolights/editor/console) and  page and click Study overview.
-
-![Portal](assets/images/NEW_GUIDES/Edit_StudyOverview.png)
-
-- Use the temporary URL assigned when your study was created. This will be something like (https://www.ebi.ac.uk/metabolights/editor/study/REQxxx). 
-
-When editing a study there is always the option to switch between the **Guided Submission** mode & the **Study Overview** editor. Look for the pop-out option in the bottom right corner of the screen or choose either option on your My studies page.
-
-![Portal](assets/images/NEW_GUIDES/GuidedSubmission_OnlineEditor.png)
-
-Studies can be edited **online** or **downloaded and edited in e.g., MS Excel**. 
-
-It is important **not to remove existing columns, change column order or alter column headers** when editing, as the format is a fixed requirement linked to validation. Additional columns can be added, e.g., in the Samples Section by choosing **+factor**, to better describe samples. This should be done online before downloading files.
-
-Some sections of metadata require ontology fields. When adding information using the online options, ontology options will appear as you type. If uploading a file without ontologies added, the Online Editor will prompt you to select ontologies in the fields above the tables.
 
 ## Shortcuts & Functions
 
@@ -314,20 +308,35 @@ Each MetaboLights study has 4 main sections, study description, sample, assay an
 
 This section provides a description of the study, an overview that will inform the reader the type of data they will find.
 
-![Portal](assets/images/image29.png)
-![Portal](assets/images/image20.png)
-**Note:** *Study identifier & title (b) Contacts (c) Study Description (Abstract) (d) Publication link (e) Design Descriptors (Keywords) (f) Protocol text*
+![Portal](assets/images/NEW_GUIDES/StudyOverviewSections.png)
+![Portal](assets/images/NEW_GUIDES/ProtocolsSection.png)
+**Note:** *(a) Study identifier & (b) title (c) Contacts (d) Study Description (Abstract) (e) Publication link (f) Design Descriptors (Keywords) (g) Funding (h) Related Datasets (i) Protocols text*
 
 
 There are several parts to this section:
 
-* `(a) Study identifier & title`: MTBLSxxx identifier provided by MetaboLights and descriptive title which should match manuscript title.
-* `(b) Author information`: A list of all contributing authors.
-* `(c) Abstract`: High level description of the study.
-* `(d) Manuscript publication information:` Manuscript title, authors and public link. A tentative title should be provided if the manuscript is in preparation. This can be updated at any stage by contacting MetaboLights Help directly and a DOI / PMID Identifier can be used to update title/author/abstract directly from the manuscript.
-* `(e) Keywords / Descriptors`: e.g., untargeted metabolites, high performance liquid chromatography, oncology
-* `(f) Descriptive protocols`: When an assay is selected a set of corresponding protocol boxes will automatically be generated in the protocol section to guide the required information.
+* `(a) Study identifier & (b) title`: MTBLSxxx identifier provided by MetaboLights and descriptive title which should match manuscript title.
+* `(c) Author information`: A list of all contributing authors.
+* `(d) Abstract`: High level description of the study.
+* `(e) Manuscript publication information:` Manuscript title, authors and public link. A tentative title should be provided if the manuscript is in preparation. This can be updated at any stage by contacting [MetaboLights Help](mailto:metabolights-help@ebi.ac.uk) directly and a DOI / PMID Identifier can be used to update title/author/abstract directly from the manuscript.
+* `(f) Keywords / Descriptors`: e.g., untargeted metabolites, high performance liquid chromatography, oncology
+* `(g) Funding`: Details of the funding that supported the study 
+* `(h) Related Datasets`: Link to related datasets in MetaboLights or any other repository
+* `(i) Descriptive protocols`: When an assay is selected a set of corresponding protocol boxes will automatically be generated in the protocol section to guide the required information.
 
+### Study accession number
+
+When you first create a new study you will be provided with information about the temporary submission request (e.g., REQxxx) as shown below. You will also receive this information by email. This **REQxxx** is a temporary identifier and **should not** be included in your manuscript.
+
+![Portal](assets/images/image12.png)
+
+Once the study passes the required validation and status is promoted to ‘Private’, an accession number (e.g., MTBLSxxx) will be issued. This **MTBLSxxx** permanent unique identifier **should be** used to reference the study in manuscripts and other communications. 
+
+As part of MetaboLights new workflow, submitters can change the status of their studies from ‘Private’ to ‘Public’.  You can also use your MetaboLights study URL https://www.ebi.ac.uk/metabolights/MTBLSxxxx to reference your study in any type of publication. 
+
+You can see a list of all your submission requests (REQxxx), studies (MTBLSxxx) & their unique identifiers on your [My Studies](https://www.ebi.ac.uk/metabolights/editor/console) page.
+
+![Portal](assets/images/image40.png)
 
 ### Sample information (s_MTBLSxxx.txt)
 
@@ -352,68 +361,23 @@ The metabolite information should include all metabolites / unknowns / features 
 
 ![Portal](assets/images/image25.png){width=600}
 
-## Validate Study
+/// note
+For more details on each study section, see the **Study Sections** tab in the navigation bar.
+///
 
-A study must pass validation to progress to the curation stage. Validation errors are evident in the information bar at the top of the study (if nothing is displayed the study has passed validation). Further information can then be found in the **Study Validations** tab.
-
-![Portal](assets/images/validation-tab.png){width=600}
-
-For the new studies in the initial stage, it shows status as **Validation Required**. You need to click **Start Validation** button to run the validation job.
-
-
-![Portal](assets/images/start-validation.png){width=600}
-
- Once the validation process has completed, the status will be updated on top of the Study title and inside the Validation box.
-
-
-![Portal](assets/images/validation-done.png){width=600}
-
-The validations report can be downloaded by clicking on the **Download Report** button. The resulting reports generated each time the validations are triggered are available by selecting the **Select a Report** drop-down menu.
-
-Further information is available in the Study Validations tab. There are 7 validation tabs, which include the reported **ERRORS** and **WARNINGS** found in all sections of the study. You must address all errors and should also address warnings where applicable to progress your study.
-
-Study validation will need to be re-run after making any type of edits to the study (e.g. metadata updates and/or data files uploads). If you have any problems or queries, please contact [MetaboLights help](mailto:metabolights-help@ebi.ac.uk).
-
-![Portal](assets/images/image28.png){width=600}
 
 ## Referencing a study
 
-### What to include in a manuscript
+/// note  | What to include in your Manuscript
 
 - Permanent unique identifier; MTBLSxxxx.
-- Public url for your metabolomics study https://www.ebi.ac.uk/metabolights/MTBLSxxxx.
-- You may also wish to cite the MetaboLights reference [Payne et al](https://doi:10.1093/nar/gkag1199).
+- Public url for your metabolomics study https://www.ebi.ac.uk/metabolights/MTBLSxxxx
+- Please add to your manuscript the following sentence (typically in the "Methods" section or just before/in the Acknowledgements): "The metabolomics data have been deposited to MetaboLights[1] repository with the study identifier MTBLSxxx".
 
-### Study accession number
+**MetaboLights Reference**:
 
-When you first create a new study you will be provided with information about the temporary submission request (e.g., REQxxx) as shown below. You will also receive this information by email. This **REQxxx** is a temporary identifier and **should not** be included in your manuscript.
+[1] Payne, T., Amaladoss, F.X., Hunter, J.E., Karaman, I., Martin, C., Polliapram, N.R.K., Tejera, N., Williams, M., Yurekten, O. and Vizcaíno, J.A. (2026). MetaboLights in 2027: Public metabolomics data at scale. Nucleic Acids Research. [online] doi:10.1093/nar/gkag1199.
 
-![Portal](assets/images/image12.png)
+We would recommend you to also include this information in a much abridged form into the abstract itself, e.g. "Data are available via MetaboLights with identifier MTBLSxxx."
 
-Once the study passes the required validation and status is promoted to ‘Private’, an accession number (e.g., MTBLSxxx) will be issued. This **MTBLSxxx** permanent unique identifier **should be** used to reference the study in manuscripts and other communications. 
-
-As part of MetaboLights new workflow, submitters can change the status of their studies from ‘Private’ to ‘Public’.  You can also use your MetaboLights study URL https://www.ebi.ac.uk/metabolights/MTBLSxxxx to reference your study in any type of publication. 
-
-You can see a list of all your submission requests (REQxxx), studies (MTBLSxxx) & their unique identifiers on your [My Studies](https://www.ebi.ac.uk/metabolights/editor/console) page.
-
-![Portal](assets/images/image40.png)
-
-### Reviewer link
-
-Once a study has been completed and the status updated to ‘Private’, a private read-only link will be available at the top of your study page to share with the journal.
-
-
-For private studies, MetaboLights also provides a **Private access token** together with the reviewer link. This token allows controlled read-only access to the private study before it is made public.
-
-Use the private access token when a reviewer, editor, or collaborator needs access to a private study but cannot access it through the reviewer link alone.
-
-1. Open your private study in the MetaboLights Online Editor.
-2. Locate the **Reviewer Link** section at the top of the study page.
-3. Copy the **Private access token** shown with the reviewer link.
-4. Share the token only with the intended reviewer, editor, or collaborator.
-
-/// warning
-Treat the private access token as confidential. Anyone with the reviewer link and token may be able to view the private study before publication.
 ///
-
-![Portal](assets/images/reviewer-accesstoken.png)
