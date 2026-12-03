@@ -1,0 +1,1801 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://www.ebi.ac.uk/metabolights/Troubleshooting/">
+      
+      
+        <link rel="prev" href="../Examples/">
+      
+      
+        <link rel="next" href="../FAQs/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Troubleshooting guide - MetaboLights Guides</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#troubleshooting" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="MetaboLights Guides" class="md-header__button md-logo" aria-label="MetaboLights Guides" data-md-component="logo">
+      
+  <img src="../assets/metabolights.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            MetaboLights Guides
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Troubleshooting guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://www.ebi.ac.uk/metabolights" class="md-tabs__link">
+        
+  
+  
+    
+  
+  MetaboLights Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href=".." class="md-tabs__link">
+          
+  
+  
+    
+  
+  General
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../Submission_Guide/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Submission Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../Overview/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Study Sections
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../Examples/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Example Studies
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Troubleshooting
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="MetaboLights Guides" class="md-nav__button md-logo" aria-label="MetaboLights Guides" data-md-component="logo">
+      
+  <img src="../assets/metabolights.png" alt="logo">
+
+    </a>
+    MetaboLights Guides
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://www.ebi.ac.uk/metabolights" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MetaboLights Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    General
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href=".." class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Checklist And General
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Checklist And General
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MetaboLights_account/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MetaboLights Account
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submission Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Submission Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Submission_Guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submission overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Study Sections
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Study Sections
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Samples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Samples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Assay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assays
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Protocol/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protocols
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MAF/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metabolites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Files
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Files
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Globus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upload using Globus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Studies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Troubleshooting
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#account-and-study-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Account and study access
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Account and study access">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#issue-i-cannot-sign-in-or-access-my-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: I cannot sign in or access my account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-my-study-is-missing-or-a-collaborator-cannot-edit-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: My study is missing, or a collaborator cannot edit it
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-i-cannot-edit-a-private-study" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: I cannot edit a private study
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#validation-and-metadata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Validation and metadata
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Validation and metadata">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#issue-i-cannot-move-a-provisional-study-to-private" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: I cannot move a provisional study to Private
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-my-study-shows-a-temporary-lock-while-i-change-its-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: My study shows a temporary lock while I change its status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-the-validation-report-still-shows-an-error-after-i-fixed-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: The validation report still shows an error after I fixed it
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-sample-or-assay-validation-reports-missing-or-unmatched-samples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Sample or assay validation reports missing or unmatched samples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-a-factor-or-sample-validation-rule-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: A factor or sample validation rule fails
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-protocol-validation-fails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Protocol validation fails
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-the-maf-is-missing-unreadable-or-fails-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: The MAF is missing, unreadable, or fails validation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#files-and-transfers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Files and transfers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Files and transfers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#issue-uploaded-files-do-not-appear-in-the-study" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Uploaded files do not appear in the study
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-the-assay-says-raw-or-derived-files-are-missing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: The assay says raw or derived files are missing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-a-filename-or-folder-name-is-rejected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: A filename or folder name is rejected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-a-raw-data-folder-fails-validation-or-cannot-be-uploaded-as-a-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: A raw data folder fails validation or cannot be uploaded as a folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-my-metadata-edits-do-not-appear-or-the-metadata-upload-is-rejected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: My metadata edits do not appear, or the metadata upload is rejected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-i-cannot-find-or-browse-to-my-private-ftp-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: I cannot find or browse to my private FTP folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-an-aspera-transfer-is-stuck-incomplete-or-leaves-aspx-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: An Aspera transfer is stuck, incomplete, or leaves .aspx files
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-globus-upload-is-unavailable-or-reports-a-permission-error" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Globus upload is unavailable or reports a permission error
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-i-need-a-file-moved-or-a-deleted-file-restored" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: I need a file moved or a deleted file restored
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reviewer-access-and-public-release" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reviewer access and public release
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Reviewer access and public release">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#issue-a-reviewer-cannot-open-my-private-study" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: A reviewer cannot open my private study
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-a-study-is-not-public-after-i-selected-a-release-or-publication-date" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: A study is not public after I selected a release or publication date
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contact-metabolights-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contact MetaboLights Help
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../FAQs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div><h1 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">¶</a></h1>
+<p>Use this page to diagnose common account, validation, metadata, and file-transfer problems. For step-by-step instructions, see the <a href="../Submission_Guide/">submission guide</a>, <a href="../">quick start guide</a>, <a href="../Files/">files guide</a>, and <a href="../Globus/">Globus guide</a>. The existing <a href="../FAQs/">FAQs</a> cover additional questions.</p>
+<p>When asking for help, include your temporary request ID (<code>REQ...</code>) or study accession (<code>MTBLS...</code>), the step you were performing, the exact error message, and when it happened. Do not send your password or a private reviewer access token.</p>
+<h2 id="account-and-study-access">Account and study access<a class="headerlink" href="#account-and-study-access" title="Permanent link">¶</a></h2>
+<h3 id="issue-i-cannot-sign-in-or-access-my-account">Issue: I cannot sign in or access my account<a class="headerlink" href="#issue-i-cannot-sign-in-or-access-my-account" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Use the email address associated with your MetaboLights account.</li>
+<li>Follow the <a href="../MetaboLights_account/#existing-user-login">existing-user login</a> or <a href="../MetaboLights_account/#new-user-registration">new-user registration</a> instructions, as appropriate.</li>
+<li>If you still cannot sign in, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a>. Do not include your password in the message.</li>
+</ul>
+<h3 id="issue-my-study-is-missing-or-a-collaborator-cannot-edit-it">Issue: My study is missing, or a collaborator cannot edit it<a class="headerlink" href="#issue-my-study-is-missing-or-a-collaborator-cannot-edit-it" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Check that you are signed in with the account associated with the study. In <strong>My Studies</strong>, check the status filter as well as the full study list.</li>
+<li>Authors do not automatically receive access to a private study. The submitter can add the collaborator as an author using the collaborator's MetaboLights account email, select the author, and choose <strong>Make Submitter</strong> to grant edit access.</li>
+<li>If the account is correct and the person has been granted access but still sees an <strong>Insufficient permissions</strong> error, contact MetaboLights Help with the study ID and the affected account email.</li>
+</ul>
+<h3 id="issue-i-cannot-edit-a-private-study">Issue: I cannot edit a private study<a class="headerlink" href="#issue-i-cannot-edit-a-private-study" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Change the study status to <strong>Provisional</strong> before making amendments.</li>
+<li>After editing, rerun validation, resolve errors, and set the status back to <strong>Private</strong>.</li>
+<li>See <a href="../#overview">updating a private study</a> and the <a href="../Submission_Guide/">study submission guide</a>.</li>
+</ul>
+<h2 id="validation-and-metadata">Validation and metadata<a class="headerlink" href="#validation-and-metadata" title="Permanent link">¶</a></h2>
+<h3 id="issue-i-cannot-move-a-provisional-study-to-private">Issue: I cannot move a provisional study to Private<a class="headerlink" href="#issue-i-cannot-move-a-provisional-study-to-private" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Open the <strong>Validations</strong> tab and run validation. Resolve every reported <strong>Error</strong>; warnings do not block the status change according to the current guide.</li>
+<li>Check that the study has the required contact information, including a Principal Investigator.</li>
+<li>After correcting metadata or files, run validation again. A previous report may not include the latest changes.</li>
+<li>See the <a href="../#overview">validation steps in the quick start guide</a>.</li>
+</ul>
+<h3 id="issue-my-study-shows-a-temporary-lock-while-i-change-its-status">Issue: My study shows a temporary lock while I change its status<a class="headerlink" href="#issue-my-study-shows-a-temporary-lock-while-i-change-its-status" title="Permanent link">¶</a></h3>
+<p>A status change or another background task can temporarily make a study view-only. The notice may say that a curator or background task is using the study.</p>
+<p><img alt="Example of the temporary study lock screen" src="../assets/images/NEW_GUIDES/LOCKED.png"></p>
+<ul>
+<li>Wait for the operation to finish, then refresh the study and try again.</li>
+<li>If the lock remains, or appears when no operation is in progress, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> with the study ID, a screenshot, and the time and action that triggered it.</li>
+</ul>
+<h3 id="issue-the-validation-report-still-shows-an-error-after-i-fixed-it">Issue: The validation report still shows an error after I fixed it<a class="headerlink" href="#issue-the-validation-report-still-shows-an-error-after-i-fixed-it" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Rerun validation after changing metadata or uploading files.</li>
+<li>Wait for the job to finish, then check the newest report in the report selector or download it for details.</li>
+<li>Confirm the change was saved or synchronized before starting validation again. See <a href="../Files/#metadata-files">metadata updates</a>.</li>
+</ul>
+<h3 id="issue-sample-or-assay-validation-reports-missing-or-unmatched-samples">Issue: Sample or assay validation reports missing or unmatched samples<a class="headerlink" href="#issue-sample-or-assay-validation-reports-missing-or-unmatched-samples" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Make sure each sample name is unique and is referenced in the relevant assay table.</li>
+<li>Check that the required sample and assay fields are complete and that ontology terms are selected where required.</li>
+<li>Preserve the metadata template's original columns, column order, and headers when editing it outside the online editor.</li>
+<li>See the <a href="../Samples/">sample guide</a> and <a href="../Assay/">assay guide</a>.</li>
+</ul>
+<h3 id="issue-a-factor-or-sample-validation-rule-fails">Issue: A factor or sample validation rule fails<a class="headerlink" href="#issue-a-factor-or-sample-validation-rule-fails" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Check that factor values are filled in for the relevant samples and that the values describe the groups in the study.</li>
+<li>Each factor must have at least two values. Empty factor cells generate a warning; fill in values where they apply and review any remaining warning.</li>
+<li>When removing a factor from a downloaded sample sheet, remove the factor in the online editor as well. Remove all associated factor columns, including any unit and ontology columns.</li>
+<li>See <a href="../Samples/#factors">adding and removing sample factors</a>.</li>
+</ul>
+<h3 id="issue-protocol-validation-fails">Issue: Protocol validation fails<a class="headerlink" href="#issue-protocol-validation-fails" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Check that each protocol name is at least 8 characters and its description is at least 40 characters.</li>
+<li>Complete the protocol sections expected for the selected assay, such as sample collection, extraction, chromatography, mass spectrometry, data transformation, or metabolite identification.</li>
+<li>See the <a href="../Protocol/">protocol guide</a>.</li>
+</ul>
+<h3 id="issue-the-maf-is-missing-unreadable-or-fails-validation">Issue: The MAF is missing, unreadable, or fails validation<a class="headerlink" href="#issue-the-maf-is-missing-unreadable-or-fails-validation" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Make sure the MAF is not empty and is referenced in the assay's <strong>Metabolite Assignment File</strong> column.</li>
+<li>Check that <code>database_identifier</code> is the first column, required columns remain in their expected order, sample names match the study, and there are no empty rows.</li>
+<li>Do not change the template's column names or order. Add any permitted extra columns only where the <a href="../MAF/">MAF guide</a> describes.</li>
+</ul>
+<h2 id="files-and-transfers">Files and transfers<a class="headerlink" href="#files-and-transfers" title="Permanent link">¶</a></h2>
+<h3 id="issue-uploaded-files-do-not-appear-in-the-study">Issue: Uploaded files do not appear in the study<a class="headerlink" href="#issue-uploaded-files-do-not-appear-in-the-study" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Wait for the transfer to finish. A completed upload to the private transfer folder is not yet visible in the study.</li>
+<li>On the <strong>Files</strong> tab, select <strong>Index Data Files</strong> for raw and derived data. Metadata files use the separate <strong>Synchronise Metadata &amp; Results Files</strong> action.</li>
+<li>Allow the indexing or synchronization job to finish, then refresh the editor.</li>
+<li>See <a href="../Files/#upload-indexing">upload and indexing</a>.</li>
+</ul>
+<h3 id="issue-the-assay-says-raw-or-derived-files-are-missing">Issue: The assay says raw or derived files are missing<a class="headerlink" href="#issue-the-assay-says-raw-or-derived-files-are-missing" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Confirm that the files have been uploaded and indexed.</li>
+<li>Check that the filename in the assay table matches the uploaded filename exactly and is in the correct <strong>Raw Spectral Data File</strong> or <strong>Derived Spectral Data File</strong> column.</li>
+<li>Include the <code>FILES/</code> prefix and the full subfolder path when files are stored in subfolders. For example: <code>FILES/RAW_FILES/subfolder/sample.raw</code>.</li>
+<li>For <code>.wiff</code> data, upload and reference both the <code>.wiff</code> and <code>.wiff.scan</code> files.  </li>
+<li>See <a href="../Files/#raw-data">file organization and assay paths</a> and the <a href="../Assay/">assay guide</a>.</li>
+</ul>
+<h3 id="issue-a-filename-or-folder-name-is-rejected">Issue: A filename or folder name is rejected<a class="headerlink" href="#issue-a-filename-or-folder-name-is-rejected" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Use only letters, numbers, hyphens, underscores, and dots in data filenames and subfolder names. Remove spaces and other special characters, then update any assay paths to match the new names.</li>
+<li>Check that the file format is supported in the <a href="../Files/#accepted-file-formats-for-raw-data">accepted raw data formats</a>.</li>
+</ul>
+<h3 id="issue-a-raw-data-folder-fails-validation-or-cannot-be-uploaded-as-a-folder">Issue: A raw data folder fails validation or cannot be uploaded as a folder<a class="headerlink" href="#issue-a-raw-data-folder-fails-validation-or-cannot-be-uploaded-as-a-folder" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Compress each raw data folder (such as <code>.d</code>, <code>.raw</code>, or an NMR raw data folder) into its own archive. Do not put multiple raw data folders into one ZIP archive.</li>
+<li>Upload the archive and reference its full path in the assay table.</li>
+<li>See <a href="../Files/#zipping-raw-data-files-folders">zipping raw data folders</a>.</li>
+</ul>
+<h3 id="issue-my-metadata-edits-do-not-appear-or-the-metadata-upload-is-rejected">Issue: My metadata edits do not appear, or the metadata upload is rejected<a class="headerlink" href="#issue-my-metadata-edits-do-not-appear-or-the-metadata-upload-is-rejected" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Keep the original filename and, when using FTP or Aspera, keep the original file format. Do not change the template's column headers or order.</li>
+<li>The drag-and-drop metadata feature accepts <code>.txt</code>, <code>.tsv</code>, <code>.csv</code>, <code>.xls</code>, and <code>.ods</code> files. Alternative formats are supported through drag and drop; FTP and Aspera uploads must use the original metadata filenames and formats.</li>
+<li>The <code>i_Investigation.txt</code> file links the study's metadata components. Preserve its structure; if the editor stops recognizing sections after this file is changed or duplicated, contact support with the study ID.</li>
+<li>After an FTP or Aspera upload, select <strong>Synchronise Metadata &amp; Results Files</strong>. With drag and drop, select <strong>Update All</strong>. Wait for the operation to finish and refresh the editor.</li>
+<li>See <a href="../Files/#metadata-files">metadata file upload and synchronization</a>.</li>
+</ul>
+<h3 id="issue-i-cannot-find-or-browse-to-my-private-ftp-folder">Issue: I cannot find or browse to my private FTP folder<a class="headerlink" href="#issue-i-cannot-find-or-browse-to-my-private-ftp-folder" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Find the FTP server, username, password, and remote folder in the study-creation email or in <strong>Files → Upload → Private FTP Upload</strong>.</li>
+<li>In your FTP client, enter the assigned remote folder path in the <strong>Remote site</strong> field. The folder may not be browseable from the server's root until you enter that exact path.</li>
+<li>Keep the password private. If the assigned details do not work, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> with the study ID; do not include the password.</li>
+</ul>
+<h3 id="issue-an-aspera-transfer-is-stuck-incomplete-or-leaves-aspx-files">Issue: An Aspera transfer is stuck, incomplete, or leaves <code>.aspx</code> files<a class="headerlink" href="#issue-an-aspera-transfer-is-stuck-incomplete-or-leaves-aspx-files" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Open Aspera Connect and check whether the transfer is paused or still running. Resume it and wait for completion before indexing the files.</li>
+<li>Run the <a href="https://test-connect.asperasoft.com/">Aspera test connection</a> check. If a firewall or proxy blocks the connection, ask your local IT team to review the Aspera connection requirements described in the <a href="../FAQs/#upload-download">FAQ</a>.</li>
+<li>If you cannot use Aspera, try FTP or Globus. If <code>.aspx</code> files remain after confirming the transfer is complete, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> before removing them.</li>
+</ul>
+<h3 id="issue-globus-upload-is-unavailable-or-reports-a-permission-error">Issue: Globus upload is unavailable or reports a permission error<a class="headerlink" href="#issue-globus-upload-is-unavailable-or-reports-a-permission-error" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Add your exact Globus identity to your MetaboLights account profile and save it.</li>
+<li>In the study's <strong>Files</strong> section, use <strong>Link</strong> to grant the study endpoint access before transferring files.</li>
+<li>To transfer directly from a personal computer, install and configure Globus Connect Personal.</li>
+<li>After the transfer finishes, use <strong>Unlink</strong> to remove the permission. If access still fails, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> with the study ID and the step that failed.</li>
+<li>See the <a href="../Globus/">Globus integration guide</a>.</li>
+</ul>
+<h3 id="issue-i-need-a-file-moved-or-a-deleted-file-restored">Issue: I need a file moved or a deleted file restored<a class="headerlink" href="#issue-i-need-a-file-moved-or-a-deleted-file-restored" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> with the study ID and the filenames or folders involved. The FAQ directs users to support for file moves and deleted-file recovery.</li>
+<li>Avoid deleting or re-uploading files until support has confirmed the safest way to proceed.</li>
+</ul>
+<h2 id="reviewer-access-and-public-release">Reviewer access and public release<a class="headerlink" href="#reviewer-access-and-public-release" title="Permanent link">¶</a></h2>
+<h3 id="issue-a-reviewer-cannot-open-my-private-study">Issue: A reviewer cannot open my private study<a class="headerlink" href="#issue-a-reviewer-cannot-open-my-private-study" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Confirm the study is <strong>Private</strong> and share the reviewer link. If prompted, share the private access token with the intended reviewer through a secure channel.</li>
+<li>Treat both the link and the token as confidential. Anyone with the link and token may be able to view the private study before publication.</li>
+<li>If the reviewer still cannot access the study, contact <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> with the study ID. Do not include the token in the support request.</li>
+</ul>
+<h3 id="issue-a-study-is-not-public-after-i-selected-a-release-or-publication-date">Issue: A study is not public after I selected a release or publication date<a class="headerlink" href="#issue-a-study-is-not-public-after-i-selected-a-release-or-publication-date" title="Permanent link">¶</a></h3>
+<p><strong>Possible solution</strong></p>
+<ul>
+<li>Check the study status and release date in the editor. MetaboLights may release a study when its release date is reached or after notification of the corresponding publication.</li>
+<li>The guide says public availability can take up to 24 hours. Manual curation may extend the release timeline.</li>
+<li>If the study remains unavailable after that period, contact MetaboLights Help with the accession and release details.</li>
+</ul>
+<h2 id="contact-metabolights-help">Contact MetaboLights Help<a class="headerlink" href="#contact-metabolights-help" title="Permanent link">¶</a></h2>
+<p>Email <a href="mailto:metabolights-help@ebi.ac.uk">MetaboLights Help</a> if the steps above do not resolve the issue, or if it involves account permissions, moving files, or recovering deleted files. Include the <code>REQ...</code> or <code>MTBLS...</code> identifier, the exact error text, what you tried, and the approximate date and time. Remove passwords and private access tokens from screenshots and messages.</p></div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../Examples/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Example Studies">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Example Studies
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../FAQs/" class="md-footer__link md-footer__link--next" aria-label="Next: FAQs">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                FAQs
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://x.com/MetaboLights" target="_blank" rel="noopener" title="x.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://bsky.app/profile/metabolights.bsky.social" target="_blank" rel="noopener" title="bsky.app" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3 3.4.4 6.7.9 10 1.3M288 227.1c-26.1-50.7-97.1-145.2-163.1-191.8C61.6-9.4 37.5-1.7 21.6 5.5 3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7 3.3-.5 6.6-.9 10-1.4-3.3.5-6.6 1-10 1.4-93.9 14-177.3 48.2-67.9 169.9C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4 102.4-103.4 28.1-156-65.8-169.9-3.3-.4-6.7-.8-10-1.3 3.4.4 6.7.9 10 1.3 64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "content.code.copy", "content.footnote.tooltips", "content.tabs.link", "content.tooltips", "navigation.footer", "navigation.indexes", "navigation.instant", "navigation.instant.prefetch", "navigation.instant.progress", "navigation.path", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.tracking", "navigation.sections", "search.highlight", "search.share", "search.suggest", "toc.follow", "toc.integrate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
